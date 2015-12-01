@@ -7,7 +7,7 @@ antreten. Es wird eine art "Show-Wettbewerbs Simulation" geschrieben in Java.
 
 ### Wird die Simulation steuerbar sein?
 RWC sollte sich später über eine GUI bedienen lassen. Dabei wird es ein Menü geben,
-über welches der Benutzer verschiedene Wettebewerbs Einstellungen tätigen kann.
+über welches der Benutzer verschiedene Wettbewerbs Einstellungen tätigen kann.
 
 ### In welchen Wettbewerb treten Roboter an?
 Sie treten nicht direkt gegeneinnander an sondern sie sollen die Zuschauer begeistern.
